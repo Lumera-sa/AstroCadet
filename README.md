@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # astro2
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# AstroCadet
+Landscape Flutter educational astronaut mission trainer game with custom Figma assets and audio.
+>>>>>>> 4a72bdef1ffa9c964f547c7f86eb765de697cd2a
