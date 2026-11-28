@@ -1,60 +1,60 @@
 # AstroCadet 🚀
 
-لعبة محاكاة تعليمية ثنائية الأبعاد (بوضع أفقي) مبنية بـ **Flutter**، تضع اللاعب في دور قائد متدرب لقاعدة مريخية (**Outpost Theta-9**) ضمن **NASA Space Apps Challenge 2026**، لتعليم **الأطفال** المفاضلة بين الخيارات وتكلفة القرارات في المهام الفضائية الواقعية.
+A landscape 2D educational simulation game built with **Flutter**, placing the player in the role of a cadet commanding a Martian outpost (**Outpost Theta-9**) for **NASA Space Apps Challenge 2026**, designed to teach **kids** the trade-offs behind real space missions.
 
-📁 **مجلد التفاصيل الكاملة والعرض التقديمي والموارد:**  
-[الاطلاع على مجلد المشروع على Google Drive](https://drive.google.com/drive/folders/1BcE1ZuZHOXIPtT4sXWdh8tQ188_VaCEW?usp=sharing)
-
----
-
-## الفئة العمرية والهدف التعليمي
-* **الفئة المستهدفة:** **الأطفال** (مناسبة لتعريف النشء بأساسيات التخطيط والمفاضلة بين الموارد بلغة بسيطة وواجهة باللغة العربية المصرية).
-* **لماذا فكرة اللعبة؟:** بدلاً من الحقائق النظرية المجردة أو التعقيد التقني الذي يفوق خلفية الأطفال، أو الترفيه البحت الذي يفقد الدقة، تقدّم **AstroCadet** تجربة اتخاذ قرار واضحة حيث لكل اختيار تكلفة وأثر مباشر على بقاء الطاقم.
+📁 **Full Project Details, Pitch Deck & Resources:**  
+[View AstroCadet Folder on Google Drive](https://drive.google.com/drive/folders/1BcE1ZuZHOXIPtT4sXWdh8tQ188_VaCEW?usp=sharing)
 
 ---
 
-## كيف تُلعب اللعبة؟
-* **مدة البقاء:** **20 Sol** (اليوم المريخي ≈ 24 ساعة و39 دقيقة، وفق مرجع NASA GISS).
-* **الطاقم ونقاط الحركة:** قيادة طاقم من **4 أفراد** مع **3 نقاط حركة (Action Points)** في كل Sol للبناء أو الصيانة أو التعدين أو الاستجابة للأحداث.
-* **الموارد والبقاء:** موازنة **6 موارد** عبر دورة ثابتة من 6 خطوات في كل Sol:
-  1. التقرير الصباحي (`Morning Report`)
-  2. الأحداث (`Event Roll`)
-  3. اتخاذ القرار (`Decide`)
-  4. المحاكاة (`Simulation`)
-  5. التغذية الراجعة (`Feedback`)
-  6. فحص الفشل (`Fail Check`) — ينتهي التحدي إذا نفد الأكسجين، أو وصلت صحة الطاقم إلى الصفر، أو بلغ الإشعاع 100.
-* **تحدي التوازن:** الاعتماد على وحدة واحدة من كل منشأة لدعم الحياة (الأكسجين، الماء، الغذاء) لا يكفي على المدى الطويل؛ فمضاعفة وحدات دعم الحياة وموازنتها قبل فترات انقطاع الاتصال (مثل اقتران المريخ الشمسي قرب Sol 10) يحسّن فرص النجاة.
+## Target Audience & Educational Purpose
+* **Target Audience:** **Kids** — tailored to introduce young learners to resource planning and real trade-offs without overwhelming technical jargon.
+* **Why This Game?** Posters and abstract facts teach trivia without decisions, mission tools are too complex for kids, and pure entertainment can lose scientific accuracy. **AstroCadet** gives kids meaningful choices where every decision has a cost and a clear consequence for crew survival.
 
 ---
 
-## المباني والموارد (قيم اللعب)
-* **الألواح الشمسية (`Solar Panels`):** تنتج طاقة ولكنها تتأثر بالعواصف الترابية وتقل كفاءتها مع الإهمال.
-* **الوحدة النووية (`Nuclear Unit`):** تكلفتها مرتفعة لكنها لا تتأثر بالعواصف الترابية.
-* **البطارية (`Battery`):** تخزّن الطاقة ولا تولّدها بنفسها.
-* **مولّد الأكسجين (`Oxygen Generator`):** يوفّر الأكسجين مقابل استهلاك طاقة، وقد يتعرض لأعطال.
-* **مُدوّر المياه (`Water Recycler`):** يعيد تدوير المياه مقابل استهلاك طاقة، ويحتاج إلى صيانة دورية.
-* **الدفيئة الزراعية (`Greenhouse`):** تنتج الغذاء بعد بدء تشغيلها وتستهلك طاقة، وقد تتعرض للتلوث أو الفطريات.
+## How to Play
+* **Mission Length:** Survive for **20 Sols** (a Martian day is roughly 24 hours and 39 minutes, per NASA GISS).
+* **Crew & Action Points:** Command a **4-person crew** and spend **3 Action Points (AP)** per Sol to build, repair, maintain, mine, or respond to events.
+* **Six-Step Sol Loop & Six Resources:** Balance **6 resources** through a fixed sequence every Sol:
+  1. **Morning Report**
+  2. **Event Roll**
+  3. **Decide**
+  4. **Simulation**
+  5. **Feedback**
+  6. **Fail Check** — the mission ends if oxygen runs out, crew health hits zero, or radiation reaches 100.
+* **The Hidden Challenge:** Having only one of each life-support building (oxygen, water, food) is not enough over time. Expanding and balancing life-support capacity ahead of communication blackouts (such as Mars solar conjunction around Sol 10) is key to surviving to Sol 20.
 
 ---
 
-## المصادر العلمية من ناسا والشفافية بين العلم واللعبة
-تستند أحداث ومفاهيم اللعبة إلى تقارير ومصادر **ناسا (NASA)**، مع توضيح صريح للفارق بين **الحقائق العلمية** وبين **أرقام وقيم اللعبة**:
-
-* **حقائق وأحداث مستوحاة من ناسا:**
-  * تأثير العواصف الترابية على ضوء الشمس والطاقة (مثل عاصفة المريخ 2018 — *NASA Science*).
-  * ارتفاع قراءات الإشعاع أثناء التوهجات الشمسية (*NASA/JPL — Curiosity*).
-  * فترة الاقتران الشمسي التي تعيق الاتصال المباشر بالمريخ لنحو أسبوعين تقريباً كل عامين (*NASA/JPL*).
-  * رصد تسربات الهواء في محطة الفضاء الدولية، وأعطال مولّد الأكسجين، وتحديات تدوير المياه ونمو النباتات في الفضاء (*NASA ISS Blog* و *NASA NTRS*).
-  * حساب طول اليوم المريخي (`Sol`) (*NASA GISS*).
-* **قيم خاصة باللعبة:** النسب المئوية داخل اللعب، واحتمالات ومدد الأحداث، وتكاليف وإنتاج المباني، وتبسيط درع الإشعاع هي **قيم مصممة لأغراض اللعب والتوازن التعليمي** وليست قياسات خام مباشرة من ناسا.
+## Buildings & Game Values
+* **Solar Panels:** Generate energy, but output drops during dust storms and if neglected.
+* **Nuclear Unit:** High material cost, unaffected by dust storms.
+* **Battery:** Stores energy without generating it on its own.
+* **Oxygen Generator:** Produces oxygen while consuming energy, and can experience malfunctions.
+* **Water Recycler:** Recycles water while consuming energy, and wears down without upkeep.
+* **Greenhouse:** Produces food after startup and uses energy, with risk of contamination.
 
 ---
 
-## البنية التقنية
-* **إطار العمل واللغة:** **Flutter** مع فصل قواعد محرك المحاكاة في **Pure Dart** لسهولة الاختبار وضمان ثبات النتائج.
-* **التصميم والواجهة:** واجهة باللغة العربية المصرية مع أصول رسومية مخصصة من **Figma**.
+## NASA Sources & Science vs. Game Values
+**AstroCadet** grounds its concepts and events in **NASA** sources while clearly separating **real science** from **game values**:
+
+* **Real-World Anchors from NASA:**
+  * **Dust Storms:** Mars dust storms blocking sunlight (e.g., the 2018 global dust storm — *NASA Science*).
+  * **Solar Flares:** Elevated radiation readings observed during solar activity (*NASA/JPL — Curiosity*).
+  * **Solar Conjunction:** Direct communication pauses around Mars for roughly two weeks roughly every two years (*NASA/JPL*).
+  * **Habitat & Life-Support Realities:** Hatch/ultrasound leak isolation, oxygen generator shutdowns, water recovery challenges, and plant growth experiments on the ISS (*NASA ISS Blog* & *NASA NTRS*).
+  * **Martian Day (`Sol`):** Martian timekeeping reference (*NASA GISS*).
+* **Game Values:** Percentages, event probabilities and durations, building costs and outputs, and simplified habitat radiation shielding are **game design numbers** created for gameplay and learning balance rather than raw NASA telemetry.
 
 ---
 
-## فريق العمل
-تم تطوير **AstroCadet** ضمن فريق **AstroCadet** تحت مظلة منظمة **Lumera-sa** (أسيوط، مصر) لمسابقة **NASA Space Apps Challenge 2026**.
+## Under the Hood
+* **Framework & Simulation Engine:** Built with **Flutter** and a **Pure Dart** simulation engine separated from the UI for deterministic testing and reliability.
+* **UI & Assets:** Features Egyptian Arabic interface text, custom **Figma** assets, and sound design.
+
+---
+
+## Team
+Developed by **Team AstroCadet** under **Lumera-sa** (Assiut, Egypt) for **NASA Space Apps Challenge 2026**.
